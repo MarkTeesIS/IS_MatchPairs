@@ -38,13 +38,8 @@ html,body{
 
 
 .card{
-
     position:relative;
-
     cursor:pointer;
-
-    transform:translate(var(--x), var(--y)) rotate(var(--r));
-
 }
 
 
@@ -175,17 +170,7 @@ deck.forEach(name=>{
     const card=document.createElement("div");
 
     card.className="card";
-
-
-    const offsetX = (Math.random() - 0.5) * 100;
-    const offsetY = (Math.random() - 0.5) * 100;
-    const rotation = (Math.random() - 0.5) * 5;
-
-
-    card.style.setProperty("--x", `${offsetX}px`);
-    card.style.setProperty("--y", `${offsetY}px`);
-    card.style.setProperty("--r", `${rotation}deg`);
-
+    
 
     card.dataset.id=name;
 
